@@ -23,5 +23,7 @@ public class Main {
         String resultado = maquina.getVasoDeCafe(vaso,1,2);
 
         System.out.println(resultado);
+
+        System.out.println("Nueva funcionalidad");
     }
 }
